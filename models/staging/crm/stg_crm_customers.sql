@@ -1,8 +1,8 @@
 select
   cus.CustomerId,
   initcap(cus.name) as FullName,
-  initcap(split_part(cus.name, ' ', 1)) as FirstName,
-  initcap(split_part(cus.name, ' ', 2)) as LastName,
+--  initcap(split_part(cus.name, ' ', 1)) as FirstName,
+--  initcap(split_part(cus.name, ' ', 2)) as LastName,
   -- cus.Phone as PhoneNumber,
   {{- phone_number_formatter('cus.Phone') -}} as PhoneNumber,
   cus.Email as EmailAddress,

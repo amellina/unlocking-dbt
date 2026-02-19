@@ -1,4 +1,6 @@
---These are literal expressions
+/*--These are literal expressions
+
+
 {{ "This compiles to a string" }}
 {{ 100 }}
 {{ ['this', 'is', 'a', 'list', 'of', 'objects'] }}
@@ -13,3 +15,4 @@
 {{ 1 != 1 }}
 {{ 1 < 2 }}
 {{ 1 > 2 }}
+*/

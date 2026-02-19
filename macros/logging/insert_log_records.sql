@@ -1,4 +1,4 @@
-{% macro insert_log_records(table_name) %}
+/* {% macro insert_log_records(table_name) %}
     {# do log(results, info=True) #}
     {% for result in results %}
         {% set query %}
@@ -18,6 +18,7 @@
 
         )
         {% endset %}
-        {% do run_query(query) %}
+        --{--% do run_query(query) %}
     {% endfor %}
 {% endmacro %}
+*/

@@ -1,3 +1,5 @@
+/*
+
 --Listing 6.1
 {% set foo = 'bar' %}
 {{ foo }}
@@ -12,3 +14,5 @@
 'bar'
 {% endset %}
 {{ foo }}
+
+*/

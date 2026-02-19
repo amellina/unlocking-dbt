@@ -1,3 +1,5 @@
+/*
+
 --Listing 6.4
 {% set foo = 'baz' %}
 
@@ -8,3 +10,5 @@
 {% else %}
     'This is only true if all of the above are false.'
 {% endif %}
+
+*/

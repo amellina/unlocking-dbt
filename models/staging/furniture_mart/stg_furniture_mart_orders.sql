@@ -8,7 +8,7 @@ select
   ord.OrderId,
   ord.CustomerId,
   initcap(ord.SalesPerson) as SalesPerson,
-  cast(ord.OrderPlacedTimestamp as timestamp_ntz) as OrderPlacedTimestamp,
+  cast(ord.OrderPlacedTimestamp as datetime) as OrderPlacedTimestamp,
   ord.OrderStatus,
-  cast(ord.UpdatedAt as timestamp_ntz) as UpdatedAt
+  cast(ord.UpdatedAt as datetime) as UpdatedAt
 from {{ ref('raw_orders') }} as ord
