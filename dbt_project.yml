@@ -1,6 +1,7 @@
-name: 'my_first_dbt_project'
-version: '1.0.0'
+version: 2
 config-version: 2
+
+name: 'my_first_dbt_project'
 
 # This setting configures which "profile" dbt uses for this project.
 profile: 'my_first_dbt_project'
